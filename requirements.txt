@@ -1,0 +1,16 @@
+langchain
+langgraph
+langsmith
+pandas
+scikit-learn
+matplotlib
+numpy
+nltk
+wordcloud
+seaborn
+langchain-openai
+python-dotenv
+langchain_tavily
+langchain-google-genai
+langchain-google-community
+google-generativeai

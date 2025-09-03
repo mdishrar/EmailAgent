@@ -1,0 +1,28 @@
+[project]
+name = "emailagentic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-api-python-client>=2.179.0",
+    "google-auth>=2.40.3",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.2",
+    "ipykernel>=6.30.1",
+    "langchain>=0.3.27",
+    "langchain-google-community>=2.0.7",
+    "langchain-google-genai>=2.1.10",
+    "langchain-openai>=0.3.32",
+    "langchain-tavily>=0.2.11",
+    "langgraph>=0.6.6",
+    "langsmith>=0.4.21",
+    "matplotlib>=3.10.6",
+    "nltk>=3.9.1",
+    "numpy>=2.3.2",
+    "pandas>=2.3.2",
+    "python-dotenv>=1.1.1",
+    "scikit-learn>=1.7.1",
+    "seaborn>=0.13.2",
+    "wordcloud>=1.9.4",
+]
